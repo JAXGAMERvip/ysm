@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+ysmteam.io.vn	TRUE	/	FALSE	1999999999	csrf_cookie_name	a6e1faa23e3cc06c77f3045f22a7ed05
+ysmteam.io.vn	TRUE	/	FALSE	1999999999	ci_session	c3d468154ebcaabbbf6dcc239953bb313e497fad
+ysmteam.io.vn	TRUE	/	FALSE	1999999999	SameSite	Lax
+
